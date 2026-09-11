@@ -1,6 +1,6 @@
-#R version 4.5.3, code was last run on 5/19/2026
+#R version 4.5.3, code was last run on 9/11/2026
 #Final code for Strait et al. 2026
-# "Climate extremes reshape reproductive phenology: Regional variability of hatch timing in the subarctic North Pacific"
+# "Climate extremes and reproductive phenology: Regional variability of hatch timing in the subarctic North Pacific"
 
 
 #LMM for the spatial analysis of hatch dates for 2018 to 2023
@@ -107,7 +107,7 @@ region.colors <- c("Eastern Kodiak" = "blue", "Kaiugnak Bay" = "forestgreen", "A
 
 #------------------Plots--------------------------------------------------------
 
-# Hatch date density plot by regions
+# Hatch date violin plot by regions
 HD.regions <- ggplot(all.fish.18.23, aes(region, as.Date(hatch_dummyDate, format = "%b-%d"), fill = region)) + 
   geom_violin(color = "gray") +
   xlab("Region") + 
@@ -129,7 +129,7 @@ HD.regions <- ggplot(all.fish.18.23, aes(region, as.Date(hatch_dummyDate, format
   guides(fill = guide_legend(nrow = 1))
 
 
-#Hatch date box plots by bay
+#Hatch date violin plot by bay
 HD.bays <- ggplot(all.fish.18.23, aes(bay, as.Date(hatch_dummyDate, format = "%b-%d"), fill = bay)) + 
   geom_violin(color = "gray") +
   ylab("Hatch Date") +

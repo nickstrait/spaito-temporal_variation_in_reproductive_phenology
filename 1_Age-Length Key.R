@@ -1,6 +1,6 @@
-#R version 4.5.3, code was last run on 5/19/2026
+#R version 4.5.3, code was last run on 9/11/2026
 #Final code for Strait et al. 2026
-# "Climate extremes reshape reproductive phenology: Regional variability of hatch timing in the subarctic North Pacific"
+# "Climate extremes and reproductive phenology: Regional variability of hatch timing in the subarctic North Pacific"
 
 #Creates annual age-length keys with a linear model
 
